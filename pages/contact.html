@@ -1,0 +1,317 @@
+<!DOCTYPE html>
+<html lang="bs">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Contact — Metalux d.o.o. Sarajevo. Write to us or call us." />
+  <title>Contact | Metalux d.o.o. Sarajevo</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="stylesheet" href="../css/main.css" />
+  <link rel="icon" type="image/png" href="../assets/logos/logo-icon-small.png" />
+
+  <style>
+    .contact-grid {
+      display: grid;
+      grid-template-columns: 1fr 1.2fr;
+      gap: var(--space-2xl);
+      align-items: start;
+    }
+
+    @media (max-width: 900px) {
+      .contact-grid { grid-template-columns: 1fr; }
+    }
+
+    .contact-form-card {
+      background: var(--white);
+      border-radius: var(--radius-lg);
+      box-shadow: var(--shadow-lg);
+      padding: var(--space-xl) var(--space-lg);
+      border: 1px solid var(--gray-100);
+    }
+
+    .form-row {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: var(--space-md);
+    }
+
+    @media (max-width: 600px) {
+      .form-row { grid-template-columns: 1fr; }
+      .contact-form-card { padding: var(--space-md); }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- =============================================
+       PAGE HEADER
+       ============================================= -->
+  <header class="page-header">
+    <div class="container">
+      <nav class="breadcrumb" aria-label="Breadcrumb">
+        <a href="../index.html" data-lang="bs">Početna</a>
+        <a href="../index.html" data-lang="en" style="display:none">Home</a>
+        <span class="sep">/</span>
+        <span data-lang="bs">Kontakt</span>
+        <span data-lang="en" style="display:none">Contact</span>
+      </nav>
+      <h1 data-lang="bs">Kontaktirajte nas</h1>
+      <h1 data-lang="en" style="display:none">Contact us</h1>
+      <p data-lang="bs">Javite nam se s upitom, zahtjevom za ponudu ili bilo kojim pitanjem. Tu smo da pomognemo.</p>
+      <p data-lang="en" style="display:none">Contact us with an inquiry, a request for a quote, or any question. We are here to help.</p>
+    </div>
+  </header>
+
+  <!-- =============================================
+       CONTACT MAIN
+       ============================================= -->
+  <section class="section">
+    <div class="container">
+      <div class="contact-grid">
+
+        <!-- Left: info -->
+        <div class="reveal">
+          <span class="section-eyebrow" data-lang="bs">Informacije</span>
+          <span class="section-eyebrow" data-lang="en" style="display:none">Information</span>
+          <span class="accent-bar"></span>
+          <h2 class="section-title" data-lang="bs">Kako nas pronaći</h2>
+          <h2 class="section-title" data-lang="en" style="display:none">How to find us</h2>
+          <p style="color:var(--gray-700);line-height:1.8;margin-bottom:var(--space-lg);" data-lang="bs">
+            Metalux d.o.o. Sarajevo stoji na raspolaganju za sve vaše tehničke upite, zahtjeve za ponudu i poslovne razgovore. Kontaktirajte nas putem telefona, e-maila ili koristite kontakt formu.
+          </p>
+          <p style="color:var(--gray-700);line-height:1.8;margin-bottom:var(--space-lg);display:none" data-lang="en">
+            Metalux d.o.o. Sarajevo is available for all your technical inquiries, quote requests, and business discussions. Contact us by phone, e-mail, or through the contact form.
+          </p>
+
+          <!-- Contact info items -->
+          <div class="info-list">
+            <div class="info-item">
+              <div class="info-icon">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 013.07 13.5a19.79 19.79 0 01-3.07-8.67A2 2 0 012 2.84h3a2 2 0 012 1.72 12.84 12.84 0 00.7 2.81 2 2 0 01-.45 2.11L6.09 10.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45 12.84 12.84 0 002.81.7A2 2 0 0122 17z"/></svg>
+              </div>
+              <div class="info-body">
+                <strong data-lang="bs">Telefon</strong>
+                <strong data-lang="en" style="display:none">Phone</strong>
+                <!-- REPLACE with real phone number -->
+                <a href="tel:+38761909996" data-i18n="contact_phone">+387 61 909 996</a>
+                <span style="display:block;font-size:0.8rem;color:var(--gray-500);margin-top:2px;" data-lang="bs">Radnim danima 08:00 – 16:00</span>
+                <span style="display:block;font-size:0.8rem;color:var(--gray-500);margin-top:2px;display:none" data-lang="en">Weekdays 08:00 – 16:00</span>
+              </div>
+            </div>
+
+            <div class="info-item">
+              <div class="info-icon">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+              </div>
+              <div class="info-body">
+                <strong>E-mail</strong>
+                <!-- REPLACE with real email -->
+                <a href="mailto:info@metalux.ba" data-i18n="contact_email">info@metalux.ba</a>
+              </div>
+            </div>
+
+            <div class="info-item">
+              <div class="info-icon">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg>
+              </div>
+              <div class="info-body">
+                <strong data-lang="bs">Adresa</strong>
+                <strong data-lang="en" style="display:none">Address</strong>
+                <!-- REPLACE with real address -->
+                <span data-lang="bs">Sarajevo, Bosna i Hercegovina</span>
+                <span data-lang="en" style="display:none">Sarajevo, Bosnia and Herzegovina</span>
+                <span style="display:block;font-size:0.8rem;color:var(--gray-500);margin-top:2px;font-style:italic;" data-lang="bs"><!-- Zamijenite s tačnom adresom --></span>
+              </div>
+            </div>
+
+            <div class="info-item">
+              <div class="info-icon">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="7" width="20" height="14" rx="2"/><path d="M16 21V5a2 2 0 00-2-2h-4a2 2 0 00-2 2v16"/></svg>
+              </div>
+              <div class="info-body">
+                <strong data-lang="bs">Kompanija</strong>
+                <strong data-lang="en" style="display:none">Company</strong>
+                <span>Metalux d.o.o. Sarajevo</span>
+                <!-- REPLACE: add ID number, PDV if applicable -->
+                <span style="display:block;font-size:0.8rem;color:var(--gray-500);margin-top:2px;" data-lang="bs"><!-- JIB: XXXXXXXXXXX --></span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Map placeholder -->
+          <div style="margin-top:var(--space-lg);">
+            <div class="map-placeholder">
+              <svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/>
+              </svg>
+              <p data-lang="bs">Google Maps — zamijenite s embed kodom</p>
+              <p data-lang="en" style="display:none">Google Maps — replace with your embed code</p>
+              <span style="font-size:0.78rem;color:var(--gray-300);" data-lang="bs">Dodajte &lt;iframe&gt; od Google Maps ovdje</span>
+              <span style="font-size:0.78rem;color:var(--gray-300);display:none" data-lang="en">Add your Google Maps &lt;iframe&gt; here</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Right: form -->
+        <div class="reveal reveal-delay-2">
+          <div class="contact-form-card">
+            <h3 style="margin-bottom:0.4rem;" data-lang="bs">Pošaljite poruku</h3>
+            <h3 style="margin-bottom:0.4rem;display:none" data-lang="en">Send a message</h3>
+            <p style="font-size:0.9rem;color:var(--gray-500);margin-bottom:var(--space-lg);" data-lang="bs">Odgovaramo u roku od jednog radnog dana.</p>
+            <p style="font-size:0.9rem;color:var(--gray-500);margin-bottom:var(--space-lg);display:none" data-lang="en">We respond within one business day.</p>
+
+            <form id="contact-form" novalidate>
+
+              <div class="form-row">
+                <div class="form-group">
+                  <label class="form-label" for="field-name" data-lang="bs">Ime i prezime *</label>
+                  <label class="form-label" for="field-name" data-lang="en" style="display:none">Full name *</label>
+                  <input
+                    type="text"
+                    id="field-name"
+                    name="name"
+                    class="form-control"
+                    required
+                    autocomplete="name"
+                    data-lang-placeholder-bs="Vaše ime"
+                    data-lang-placeholder-en="Your name"
+                    placeholder="Vaše ime"
+                  />
+                </div>
+
+                <div class="form-group">
+                  <label class="form-label" for="field-company" data-lang="bs">Kompanija</label>
+                  <label class="form-label" for="field-company" data-lang="en" style="display:none">Company</label>
+                  <input
+                    type="text"
+                    id="field-company"
+                    name="company"
+                    class="form-control"
+                    autocomplete="organization"
+                    data-lang-placeholder-bs="Naziv firme (opciono)"
+                    data-lang-placeholder-en="Company name (optional)"
+                    placeholder="Naziv firme (opciono)"
+                  />
+                </div>
+              </div>
+
+              <div class="form-row">
+                <div class="form-group">
+                  <label class="form-label" for="field-email">E-mail *</label>
+                  <input
+                    type="email"
+                    id="field-email"
+                    name="email"
+                    class="form-control"
+                    required
+                    autocomplete="email"
+                    data-lang-placeholder-bs="vas@email.com"
+                    data-lang-placeholder-en="your@email.com"
+                    placeholder="vas@email.com"
+                  />
+                </div>
+
+                <div class="form-group">
+                  <label class="form-label" for="field-phone" data-lang="bs">Telefon</label>
+                  <label class="form-label" for="field-phone" data-lang="en" style="display:none">Phone</label>
+                  <input
+                    type="tel"
+                    id="field-phone"
+                    name="phone"
+                    class="form-control"
+                    autocomplete="tel"
+                    data-lang-placeholder-bs="+387 61 909 996"
+                    data-lang-placeholder-en="+387 61 909 996"
+                    placeholder="+387 61 909 996"
+                  />
+                </div>
+              </div>
+
+              <div class="form-group">
+                <label class="form-label" for="field-subject" data-lang="bs">Predmet upita</label>
+                <label class="form-label" for="field-subject" data-lang="en" style="display:none">Subject of inquiry</label>
+                <select id="field-subject" name="subject" class="form-control">
+                  <option value="" data-lang="bs">Odaberite kategoriju</option>
+                  <option value="" data-lang="en" style="display:none">Select a category</option>
+                  <option value="kablovski-regali" data-lang="bs">Kablovski regali</option>
+                  <option value="kablovski-regali" data-lang="en" style="display:none">Cable tray systems</option>
+                  <option value="gromobranija" data-lang="bs">Gromobranija</option>
+                  <option value="gromobranija" data-lang="en" style="display:none">Lightning protection</option>
+                  <option value="ovjesni-pribor" data-lang="bs">Ovjesni pribor</option>
+                  <option value="ovjesni-pribor" data-lang="en" style="display:none">Suspension accessories</option>
+                  <option value="ostalo" data-lang="bs">Ostalo</option>
+                  <option value="ostalo" data-lang="en" style="display:none">Other</option>
+                </select>
+              </div>
+
+              <div class="form-group">
+                <label class="form-label" for="field-message" data-lang="bs">Poruka *</label>
+                <label class="form-label" for="field-message" data-lang="en" style="display:none">Message *</label>
+                <textarea
+                  id="field-message"
+                  name="message"
+                  class="form-control"
+                  required
+                  data-lang-placeholder-bs="Opišite vaš upit ili zahtjev za ponudu..."
+                  data-lang-placeholder-en="Describe your inquiry or request for a quote..."
+                  placeholder="Opišite vaš upit ili zahtjev za ponudu..."
+                ></textarea>
+              </div>
+
+              <button type="submit" class="btn btn-primary" style="width:100%;justify-content:center;">
+                <span data-lang="bs">Pošaljite poruku</span>
+                <span data-lang="en" style="display:none">Send message</span>
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="22" y1="2" x2="11" y2="13"/><polygon points="22 2 15 22 11 13 2 9 22 2"/></svg>
+              </button>
+
+              <div id="form-message" class="form-message" role="status" aria-live="polite"></div>
+
+            </form>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- =============================================
+       CTA STRIP
+       ============================================= -->
+  <section class="section section--dark" style="padding-block:var(--space-xl);">
+    <div class="container">
+      <div style="text-align:center;" class="reveal">
+        <h3 data-lang="bs">Radujemo se saradnji</h3>
+        <h3 data-lang="en" style="display:none">We look forward to working with you</h3>
+        <p style="color:rgba(255,255,255,0.7);margin-top:0.5rem;margin-inline:auto;" data-lang="bs">Metalux d.o.o. Sarajevo — Pouzdan partner za industrijska i elektro rješenja.</p>
+        <p style="color:rgba(255,255,255,0.7);margin-top:0.5rem;margin-inline:auto;display:none" data-lang="en">Metalux d.o.o. Sarajevo — a reliable partner for industrial and electrical solutions.</p>
+      </div>
+    </div>
+  </section>
+
+  <script src="../js/layout.js"></script>
+  <script src="../js/shared.js"></script>
+
+  <script>
+    // Update placeholders on lang change
+    document.addEventListener('DOMContentLoaded', () => {
+      function updatePlaceholders(lang) {
+        document.querySelectorAll('[data-lang-placeholder-bs]').forEach(el => {
+          el.placeholder = el.getAttribute(`data-lang-placeholder-${lang}`) || el.placeholder;
+        });
+      }
+
+      // Observe lang button clicks
+      document.querySelectorAll('.lang-btn').forEach(btn => {
+        btn.addEventListener('click', () => {
+          setTimeout(() => updatePlaceholders(btn.getAttribute('data-lang-btn')), 50);
+        });
+      });
+
+      // Initial
+      const lang = localStorage.getItem('metalux_lang') || 'bs';
+      updatePlaceholders(lang);
+    });
+  </script>
+</body>
+</html>

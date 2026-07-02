@@ -1,0 +1,383 @@
+<!DOCTYPE html>
+<html lang="bs">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Programi — Metalux d.o.o. Sarajevo. Kablovski regali, gromobranija i ovjesni pribor." />
+  <title>Programi | Metalux d.o.o. Sarajevo</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="stylesheet" href="../css/main.css" />
+  <link rel="icon" type="image/png" href="../assets/logos/logo-icon-small.png" />
+
+  <style>
+    /* Programs-page specific */
+    .program-detail {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: var(--space-2xl);
+      align-items: center;
+    }
+
+    .program-detail.reverse { direction: rtl; }
+    .program-detail.reverse > * { direction: ltr; }
+
+    .program-visual {
+      border-radius: var(--radius-lg);
+      overflow: hidden;
+      box-shadow: var(--shadow-lg);
+    }
+
+    .program-features-list {
+      display: flex;
+      flex-direction: column;
+      gap: 0.75rem;
+      margin-block: var(--space-md);
+    }
+
+    .program-feature {
+      display: flex;
+      align-items: flex-start;
+      gap: 0.6rem;
+      font-size: 0.93rem;
+      color: var(--gray-700);
+      line-height: 1.6;
+    }
+
+    .program-feature-icon {
+      flex-shrink: 0;
+      width: 20px; height: 20px;
+      color: var(--blue-mid);
+      margin-top: 1px;
+    }
+
+    .program-tag {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.4rem;
+      background: var(--gray-100);
+      border-radius: 20px;
+      padding: 0.25rem 0.85rem;
+      font-size: 0.78rem;
+      font-weight: 600;
+      color: var(--blue-mid);
+      margin: 0.2rem;
+    }
+
+    .tag-group { margin-bottom: var(--space-md); }
+
+    .program-section {
+      padding-block: var(--space-2xl);
+    }
+
+    .program-section:nth-child(even) {
+      background: var(--off-white);
+    }
+
+    @media (max-width: 768px) {
+      .program-detail { grid-template-columns: 1fr; }
+      .program-detail.reverse { direction: ltr; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- =============================================
+       PAGE HEADER
+       ============================================= -->
+  <header class="page-header">
+    <div class="container">
+      <nav class="breadcrumb" aria-label="Breadcrumb">
+        <a href="../index.html" data-lang="bs">Početna</a>
+        <a href="../index.html" data-lang="en" style="display:none">Home</a>
+        <span class="sep" aria-hidden="true">/</span>
+        <span data-lang="bs">Programi</span>
+        <span data-lang="en" style="display:none">Programs</span>
+      </nav>
+      <h1 data-lang="bs">Naši programi</h1>
+      <h1 data-lang="en" style="display:none">Our programs</h1>
+      <p data-lang="bs">Specijalizirani smo za tri ključna segmenta industrijskih elektro i instalacijskih rješenja.</p>
+      <p data-lang="en" style="display:none">We specialise in three key segments of industrial electrical and installation solutions.</p>
+    </div>
+  </header>
+
+  <!-- =============================================
+       OVERVIEW CARDS
+       ============================================= -->
+  <section class="section section--alt">
+    <div class="container">
+      <div class="grid-3">
+        <a href="#kablovski-regali" class="card reveal reveal-delay-1" style="padding:var(--space-md);text-decoration:none;">
+          <div class="card-icon">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="3" width="20" height="14" rx="2"/><line x1="8" y1="21" x2="16" y2="21"/><line x1="12" y1="17" x2="12" y2="21"/></svg>
+          </div>
+          <h3 class="card-title" data-lang="bs">Kablovski regali</h3>
+          <h3 class="card-title" data-lang="en" style="display:none">Cable tray systems</h3>
+          <p class="card-text" data-lang="bs">Sistemi za organizaciju i zaštitu elektro instalacija.</p>
+          <p class="card-text" data-lang="en" style="display:none">Systems for organising and protecting electrical installations.</p>
+        </a>
+
+        <a href="#gromobranija" class="card reveal reveal-delay-2" style="padding:var(--space-md);text-decoration:none;">
+          <div class="card-icon">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg>
+          </div>
+          <h3 class="card-title" data-lang="bs">Gromobranija</h3>
+          <h3 class="card-title" data-lang="en" style="display:none">Lightning protection</h3>
+          <p class="card-text" data-lang="bs">Gromobranska zaštita i oprema za uzemljenje.</p>
+          <p class="card-text" data-lang="en" style="display:none">Lightning protection and grounding equipment.</p>
+        </a>
+
+        <a href="#ovjesni-pribor" class="card reveal reveal-delay-3" style="padding:var(--space-md);text-decoration:none;">
+          <div class="card-icon">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="12" y1="2" x2="12" y2="22"/><path d="M17 5H9.5a3.5 3.5 0 000 7h5a3.5 3.5 0 010 7H6"/></svg>
+          </div>
+          <h3 class="card-title" data-lang="bs">Ovjesni pribor</h3>
+          <h3 class="card-title" data-lang="en" style="display:none">Suspension accessories</h3>
+          <p class="card-text" data-lang="bs">Nosači i ovjesni sistemi za vodu, struju i grijanje.</p>
+          <p class="card-text" data-lang="en" style="display:none">Brackets and suspension systems for water, electricity, and heating.</p>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- =============================================
+       PROGRAM 1 — KABLOVSKI REGALI
+       ============================================= -->
+  <section class="program-section" id="kablovski-regali">
+    <div class="container">
+      <div class="program-detail">
+
+        <div class="program-visual reveal">
+          <img src="/assets/images/kanali.png" alt="">
+        </div>
+
+        <div class="reveal reveal-delay-2">
+          <span class="section-eyebrow" data-lang="bs">Program 01</span>
+          <span class="section-eyebrow" data-lang="en" style="display:none">Program 01</span>
+          <span class="accent-bar"></span>
+          <h2 class="section-title" data-lang="bs">Kablovski regali</h2>
+          <h2 class="section-title" data-lang="en" style="display:none">Cable tray systems</h2>
+          <p style="color:var(--gray-700);line-height:1.8;margin-bottom:var(--space-md);" data-lang="bs">
+            Kablovski regali su nosivi sistemi koji služe za organizaciju, vođenje i zaštitu kablova u elektro instalacijama. Primjenjuju se u gotovo svim vrstama objekata — od industrijskih hala i energetskih postrojenja do tunela, autoputeva i velikih infrastrukturnih projekata. Montirani na betonske ili čelične konstrukcije, pružaju stabilan i dugotrajno pouzdan oslonac za kablove, neovisno o uvjetima u kojima se koriste.
+          </p>
+          <p style="color:var(--gray-700);line-height:1.8;margin-bottom:var(--space-md);" data-lang="bs">
+            Za projekte u tunelima i podzemnim objektima koristimo regale povećane otpornosti na vlagu i koroziju, dok za autoputeve i vanjske instalacije biramo sisteme s odgovarajućim stupnjem zaštite. Svaki projekt zahtijeva prilagođen pristup — odabir dimenzija, materijala i načina montaže određujemo prema tehničkim uvjetima, opterećenju i specifičnostima lokacije.
+          </p>
+          <p style="color:var(--gray-700);line-height:1.8;margin-bottom:var(--space-md);display:none" data-lang="en">
+            Cable trays are a system used for organising, supporting, and protecting cables in electrical installations. We offer various types of trays suitable for industrial, commercial, and infrastructure applications.
+          </p>
+
+          <div class="tag-group">
+            <span class="program-tag" data-lang="bs">Perforirani regali</span>
+            <span class="program-tag" data-lang="en" style="display:none">Perforated trays</span>
+            <span class="program-tag" data-lang="bs">Ljestvičasti regali</span>
+            <span class="program-tag" data-lang="en" style="display:none">Ladder trays</span>
+            <span class="program-tag" data-lang="bs">Žičani regali</span>
+            <span class="program-tag" data-lang="en" style="display:none">Wire mesh trays</span>
+            <span class="program-tag" data-lang="bs">Nosači i pribor</span>
+            <span class="program-tag" data-lang="en" style="display:none">Brackets and accessories</span>
+          </div>
+
+          <ul class="program-features-list">
+            <li class="program-feature">
+              <svg class="program-feature-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>
+              <span data-lang="bs">Pogodni za instalacije u industrijskim halama, energetskim objektima i komercijalnim zgradama</span>
+              <span data-lang="en" style="display:none">Suitable for installations in industrial halls, energy facilities, and commercial buildings</span>
+            </li>
+            <li class="program-feature">
+              <svg class="program-feature-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>
+              <span data-lang="bs">Dostupni u galvaniziranom i nehrđajućem čeliku i vatrootpornoj (E30/90) izvedbi</span>
+              <span data-lang="en" style="display:none">Available in galvanised and stainless steel, and in PVC versions</span>
+            </li>
+            <li class="program-feature">
+              <svg class="program-feature-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>
+              <span data-lang="bs">Modularni sistemi za jednostavnu montažu i proširenje</span>
+              <span data-lang="en" style="display:none">Modular systems for easy installation and expansion</span>
+            </li>
+            <li class="program-feature">
+              <svg class="program-feature-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>
+              <span data-lang="bs">Kompletna paleta spojnih elemenata, nosača i završnih komada</span>
+              <span data-lang="en" style="display:none">Complete range of connectors, brackets, and end pieces</span>
+            </li>
+          </ul>
+
+          <a href="contact.html" class="btn btn-outline-dark" style="margin-top:var(--space-sm);">
+            <span data-lang="bs">Zatražite ponudu</span>
+            <span data-lang="en" style="display:none">Request a quote</span>
+            <svg class="arrow" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+          </a>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- =============================================
+       PROGRAM 2 — GROMOBRANIJA
+       ============================================= -->
+  <section class="program-section section--alt" id="gromobranija">
+    <div class="container">
+      <div class="program-detail reverse">
+
+        <div class="program-visual reveal reveal-delay-2">
+          <img src="/assets/images/lighting_protection.png" alt="">
+        </div>
+
+        <div class="reveal">
+          <span class="section-eyebrow" data-lang="bs">Program 02</span>
+          <span class="section-eyebrow" data-lang="en" style="display:none">Program 02</span>
+          <span class="accent-bar"></span>
+          <h2 class="section-title" data-lang="bs">Gromobranija</h2>
+          <h2 class="section-title" data-lang="en" style="display:none">Lightning protection</h2>
+          <p style="color:var(--gray-700);line-height:1.8;margin-bottom:var(--space-md);" data-lang="bs">
+            Gromobranska zaštita predstavlja važan sigurnosni sistem za objekte kod kojih je zaštita od atmosferskih pražnjenja tehnički i zakonski zahtjev. Program obuhvata opremu za aktivne i pasivne gromobranske sisteme, uključujući gromobrane sa ranim startovanjem, prihvatne vodove, odvode i elemente uzemljenja.
+          </p>
+          <p style="color:var(--gray-700);line-height:1.8;margin-bottom:var(--space-md);" data-lang="bs">
+            Sistemi se primjenjuju na stambenim i poslovnim objektima, industrijskim halama, skladištima, elektroenergetskim postrojenjima, dalekovodima i telekomunikacijskim tornjevima. Poseban značaj ima pravilno izvedeno uzemljenje, jer ono direktno utiče na sigurnost elektroinstalacija i pouzdanost cjelokupnog sistema zaštite.
+          </p>
+          <p style="color:var(--gray-700);line-height:1.8;margin-bottom:var(--space-md);display:none" data-lang="en">
+            Lightning protection is a critical element of every facility and must be designed and built in accordance with current standards. We offer equipment for a complete system of lightning capture, down conductors, and grounding.
+          </p>
+
+          <div class="tag-group">
+            <span class="program-tag" data-lang="bs">Hvatači munje</span>
+            <span class="program-tag" data-lang="en" style="display:none">Air terminals</span>
+            <span class="program-tag" data-lang="bs">Odvodni vodiči</span>
+            <span class="program-tag" data-lang="en" style="display:none">Down conductors</span>
+            <span class="program-tag" data-lang="bs">Uzemljenje</span>
+            <span class="program-tag" data-lang="en" style="display:none">Grounding</span>
+            <span class="program-tag" data-lang="bs">Spojni elementi</span>
+            <span class="program-tag" data-lang="en" style="display:none">Connectors</span>
+          </div>
+
+          <ul class="program-features-list">
+            <li class="program-feature">
+              <svg class="program-feature-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>
+              <span data-lang="bs">Hvatači munje i gromobranske šipke za različite tipove objekata</span>
+              <span data-lang="en" style="display:none">Air terminals and lightning rods for various building types</span>
+            </li>
+            <li class="program-feature">
+              <svg class="program-feature-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>
+              <span data-lang="bs">Bakreni i aluminijski odvodni vodiči, nosači i stezaljke</span>
+              <span data-lang="en" style="display:none">Copper and aluminium down conductors, brackets, and clamps</span>
+            </li>
+            <li class="program-feature">
+              <svg class="program-feature-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>
+              <span data-lang="bs">Zemeljne elektrode i oprema za kontrolu otpora uzemljenja</span>
+              <span data-lang="en" style="display:none">Earth electrodes and equipment for monitoring grounding resistance</span>
+            </li>
+            <li class="program-feature">
+              <svg class="program-feature-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>
+              <span data-lang="bs">Ekvipotencijalni sabirnici i pribor za izjednačavanje potencijala</span>
+              <span data-lang="en" style="display:none">Equipotential bonding bars and accessories for potential equalisation</span>
+            </li>
+          </ul>
+
+          <a href="contact.html" class="btn btn-outline-dark" style="margin-top:var(--space-sm);">
+            <span data-lang="bs">Zatražite ponudu</span>
+            <span data-lang="en" style="display:none">Request a quote</span>
+            <svg class="arrow" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+          </a>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- =============================================
+       PROGRAM 3 — OVJESNI PRIBOR
+       ============================================= -->
+  <section class="program-section" id="ovjesni-pribor">
+    <div class="container">
+      <div class="program-detail">
+
+        <div class="program-visual reveal">
+          <img src="/assets/images/suspension_accessories.png" alt="">
+        </div>
+
+        <div class="reveal reveal-delay-2">
+          <span class="section-eyebrow" data-lang="bs">Program 03</span>
+          <span class="section-eyebrow" data-lang="en" style="display:none">Program 03</span>
+          <span class="accent-bar"></span>
+          <h2 class="section-title" data-lang="bs">Ovjesni pribor za vodu, struju i grijanje</h2>
+          <h2 class="section-title" data-lang="en" style="display:none">Suspension accessories for water, electricity and heating</h2>
+          <p style="color:var(--gray-700);line-height:1.8;margin-bottom:var(--space-md);" data-lang="bs">
+            Ovjesni i montažni sistemi predstavljaju važan dio instalacija u stambenim, poslovnim i industrijskim objektima. Program obuhvata rješenja za nošenje i pričvršćivanje cjevovoda, kablova, ventilacionih, šprinkler, vodovodnih, grijnih i elektroinstalacijskih sistema.
+          </p>
+          <p style="color:var(--gray-700);line-height:1.8;margin-bottom:var(--space-md);" data-lang="bs">
+            U ponudi su različiti nosači, konzole, profili, obujmice, navojne šipke i pripadajući montažni elementi, prilagođeni za ugradnju na betonske, čelične i druge vrste konstrukcija. Sistemi omogućavaju sigurnu, stabilnu i urednu montažu instalacija, uz mogućnost primjene u standardnim i zahtjevnijim tehničkim uslovima.
+          </p>
+
+          <p style="color:var(--gray-700);line-height:1.8;margin-bottom:var(--space-md);display:none" data-lang="en">
+            Suspension systems are an indispensable part of every installation. We offer a complete range of brackets, threaded rods, clamps, and consoles for supporting pipework, cables, and installation systems in industrial and residential buildings.
+          </p>
+
+          <div class="tag-group">
+            <span class="program-tag" data-lang="bs">Navojne šipke</span>
+            <span class="program-tag" data-lang="en" style="display:none">Threaded rods</span>
+            <span class="program-tag" data-lang="bs">Obujmice</span>
+            <span class="program-tag" data-lang="en" style="display:none">Pipe clamps</span>
+            <span class="program-tag" data-lang="bs">Profili</span>
+            <span class="program-tag" data-lang="en" style="display:none">Brackets</span>
+            <span class="program-tag" data-lang="bs">Ovjesne šine</span>
+            <span class="program-tag" data-lang="en" style="display:none">Strut channels</span>
+          </div>
+
+          <ul class="program-features-list">
+            <li class="program-feature">
+              <svg class="program-feature-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>
+              <span data-lang="bs">Navojne šipke i matice za fiksiranje instalacija od stropa i zidova</span>
+              <span data-lang="en" style="display:none">Threaded rods and nuts for fixing installations from ceilings and walls</span>
+            </li>
+            <li class="program-feature">
+              <svg class="program-feature-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>
+              <span data-lang="bs">Cijevne spajalice i hvatači za cijevi različitih dimenzija</span>
+              <span data-lang="en" style="display:none">Pipe clamps and holders for pipes of various dimensions</span>
+            </li>
+            <li class="program-feature">
+              <svg class="program-feature-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>
+              <span data-lang="bs">Ovjesne šine (Unistrut / C-profil) i prateći pribor za montažu</span>
+              <span data-lang="en" style="display:none">Strut channels (Unistrut / C-profile) and associated mounting accessories</span>
+            </li>
+            <li class="program-feature">
+              <svg class="program-feature-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>
+              <span data-lang="bs">Galvanizirani i inox izvedba za povećanu otpornost na koroziju</span>
+              <span data-lang="en" style="display:none">Galvanised and stainless-steel versions for increased corrosion resistance</span>
+            </li>
+          </ul>
+
+          <a href="contact.html" class="btn btn-outline-dark" style="margin-top:var(--space-sm);">
+            <span data-lang="bs">Zatražite ponudu</span>
+            <span data-lang="en" style="display:none">Request a quote</span>
+            <svg class="arrow" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+          </a>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- =============================================
+       CTA
+       ============================================= -->
+  <section class="cta-banner">
+    <div class="container" style="position:relative;z-index:1;">
+      <div class="reveal">
+        <span class="section-eyebrow" style="color:var(--blue-sky);" data-lang="bs">Zatražite ponudu</span>
+        <span class="section-eyebrow" style="color:var(--blue-sky);display:none" data-lang="en">Request a quote</span>
+        <h2 data-lang="bs">Trebate ponudu za vaš projekat?</h2>
+        <h2 data-lang="en" style="display:none">Need a quote for your project?</h2>
+        <p data-lang="bs">Kontaktirajte nas sa specifičnostima vašeg projekta i mi ćemo vam dostaviti preciznu ponudu.</p>
+        <p data-lang="en" style="display:none">Contact us with your project specifics and we will provide you with a precise quote.</p>
+        <div class="btn-group" style="margin-top:var(--space-lg);">
+          <a href="contact.html" class="btn btn-primary" data-lang="bs">Kontaktirajte nas</a>
+          <a href="contact.html" class="btn btn-primary" data-lang="en" style="display:none">Contact us</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <script src="../js/layout.js"></script>
+  <script src="../js/shared.js"></script>
+</body>
+</html>
