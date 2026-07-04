@@ -142,13 +142,7 @@
           <!-- Map placeholder -->
           <div style="margin-top:var(--space-lg);">
             <div class="map-placeholder">
-              <svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
-                <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/>
-              </svg>
-              <p data-lang="bs">Google Maps — zamijenite s embed kodom</p>
-              <p data-lang="en" style="display:none">Google Maps — replace with your embed code</p>
-              <span style="font-size:0.78rem;color:var(--gray-300);" data-lang="bs">Dodajte &lt;iframe&gt; od Google Maps ovdje</span>
-              <span style="font-size:0.78rem;color:var(--gray-300);display:none" data-lang="en">Add your Google Maps &lt;iframe&gt; here</span>
+              <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d669.6397646935114!2d18.394407369613045!3d43.85355716528149!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x4758c98a79483e29%3A0xbea7404f16dbad4e!2sMetalux%20d.o.o.%20Sarajevo!5e1!3m2!1sen!2sba!4v1783183088532!5m2!1sen!2sba" width="100%" height="250" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe>
             </div>
           </div>
         </div>
@@ -161,7 +155,11 @@
             <p style="font-size:0.9rem;color:var(--gray-500);margin-bottom:var(--space-lg);" data-lang="bs">Odgovaramo u roku od jednog radnog dana.</p>
             <p style="font-size:0.9rem;color:var(--gray-500);margin-bottom:var(--space-lg);display:none" data-lang="en">We respond within one business day.</p>
 
-            <form id="contact-form" novalidate>
+            <form id="contact-form" action="https://api.web3forms.com/submit" method="POST">
+
+               <input type="hidden" name="access_key" value="dd684248-3739-44f9-b308-044a55f2b0cd">
+               <input type="hidden" name="subject" value="Nova poruka sa Metalux web stranice">
+               <input type="hidden" name="redirect" value="https://metalux.ba/pages/contact.html">
 
               <div class="form-row">
                 <div class="form-group">
@@ -221,9 +219,9 @@
                     name="phone"
                     class="form-control"
                     autocomplete="tel"
-                    data-lang-placeholder-bs="+387 61 909 996"
-                    data-lang-placeholder-en="+387 61 909 996"
-                    placeholder="+387 61 909 996"
+                    data-lang-placeholder-bs="+387 XX XXX XXX"
+                    data-lang-placeholder-en="+387 XX XXX XXX"
+                    placeholder="+387 XX XXX XXX"
                   />
                 </div>
               </div>
@@ -231,7 +229,7 @@
               <div class="form-group">
                 <label class="form-label" for="field-subject" data-lang="bs">Predmet upita</label>
                 <label class="form-label" for="field-subject" data-lang="en" style="display:none">Subject of inquiry</label>
-                <select id="field-subject" name="subject" class="form-control">
+                <select id="field-subject" name="inquiry_type" class="form-control">
                   <option value="" data-lang="bs">Odaberite kategoriju</option>
                   <option value="" data-lang="en" style="display:none">Select a category</option>
                   <option value="kablovski-regali" data-lang="bs">Kablovski regali</option>

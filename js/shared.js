@@ -212,37 +212,37 @@ const ScrollReveal = (() => {
 /* ============================================================
    CONTACT FORM
    ============================================================ */
-const ContactForm = (() => {
-  function init() {
-    const form = document.getElementById('contact-form');
-    if (!form) return;
+// const ContactForm = (() => {
+//   function init() {
+//     const form = document.getElementById('contact-form');
+//     if (!form) return;
 
-    form.addEventListener('submit', e => {
-      e.preventDefault();
+//     form.addEventListener('submit', e => {
+//       e.preventDefault();
 
-      const btn = form.querySelector('[type="submit"]');
-      const msgEl = document.getElementById('form-message');
-      const lang = LangManager.get();
+//       const btn = form.querySelector('[type="submit"]');
+//       const msgEl = document.getElementById('form-message');
+//       const lang = LangManager.get();
 
-      btn.disabled = true;
-      btn.textContent = lang === 'bs' ? 'Slanje...' : 'Sending...';
+//       btn.disabled = true;
+//       btn.textContent = lang === 'bs' ? 'Slanje...' : 'Sending...';
 
-      // Simulate send (no backend)
-      setTimeout(() => {
-        msgEl.className = 'form-message success';
-        msgEl.textContent = lang === 'bs'
-          ? 'Vaša poruka je poslana. Javit ćemo se uskoro.'
-          : 'Your message has been sent. We will get back to you shortly.';
+//       // Simulate send (no backend)
+//       setTimeout(() => {
+//         msgEl.className = 'form-message success';
+//         msgEl.textContent = lang === 'bs'
+//           ? 'Vaša poruka je poslana. Javit ćemo se uskoro.'
+//           : 'Your message has been sent. We will get back to you shortly.';
 
-        form.reset();
-        btn.disabled = false;
-        btn.textContent = lang === 'bs' ? 'Pošaljite poruku' : 'Send message';
-      }, 1200);
-    });
-  }
+//         form.reset();
+//         btn.disabled = false;
+//         btn.textContent = lang === 'bs' ? 'Pošaljite poruku' : 'Send message';
+//       }, 1200);
+//     });
+//   }
 
-  return { init };
-})();
+//   return { init };
+// })();
 
 
 /* ============================================================
@@ -265,6 +265,5 @@ document.addEventListener('DOMContentLoaded', () => {
   Navbar.init();
   LangManager.init();
   ScrollReveal.init();
-  ContactForm.init();
   initHeroScroll();
 });
