@@ -1,0 +1,2 @@
+# Cloudflare supplies the managed crawler directives.
+Sitemap: https://metalux.ba/sitemap.xml

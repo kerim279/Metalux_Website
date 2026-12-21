@@ -144,10 +144,9 @@ const Navbar = (() => {
     updateState();
 
     // Mark active link
-    const currentPath = window.location.pathname.split('/').pop() || 'index.html';
+    const pagePath = path => path.replace(/(?:index)?\.html$/, '');
     document.querySelectorAll('.nav-link').forEach(link => {
-      const href = link.getAttribute('href').split('/').pop();
-      link.classList.toggle('active', href === currentPath);
+      link.classList.toggle('active', pagePath(link.pathname) === pagePath(location.pathname));
     });
 
     // Mobile hamburger
